@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 176" width="880" height="176" role="img" aria-label="Triage Board: RULES, SKILLS, and MCP">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <!-- Lane 1: RULES -->
+    <rect x="4" y="8" width="278" height="160" rx="8" fill="#1a2e05" stroke="#84cc16" stroke-width="1.5"/>
+    <rect x="22" y="26" width="66" height="24" rx="4" fill="#4d7c0f"/>
+    <text x="55" y="42" font-size="11.5" font-weight="800" letter-spacing="1.2" text-anchor="middle" fill="#f7fee7">RULES</text>
+    <text x="22" y="78" font-size="15.5" font-weight="700" fill="#f4f4f5">Stack-matched guardrails</text>
+    <text x="22" y="102" font-size="12.5" fill="#d4d4d8">Top 1–2 AGENTS.md or</text>
+    <text x="22" y="120" font-size="12.5" fill="#d4d4d8">.agents/rules/*.md picks</text>
+    <text x="22" y="146" font-size="11" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#bef264">AGENTS.md · .agents/rules/</text>
+
+    <!-- Lane 2: SKILLS -->
+    <rect x="301" y="8" width="278" height="160" rx="8" fill="#431407" stroke="#fb923c" stroke-width="1.5"/>
+    <rect x="319" y="26" width="72" height="24" rx="4" fill="#c2410c"/>
+    <text x="355" y="42" font-size="11.5" font-weight="800" letter-spacing="1.2" text-anchor="middle" fill="#fff7ed">SKILLS</text>
+    <text x="319" y="78" font-size="15.5" font-weight="700" fill="#f4f4f5">Repetitive workflows</text>
+    <text x="319" y="102" font-size="12.5" fill="#d4d4d8">Useful Antigravity skills</text>
+    <text x="319" y="120" font-size="12.5" fill="#d4d4d8">for tasks inside your repo</text>
+    <text x="319" y="146" font-size="11" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#fdba74">SKILL.md · slash workflows</text>
+
+    <!-- Lane 3: MCP -->
+    <rect x="598" y="8" width="278" height="160" rx="8" fill="#422006" stroke="#facc15" stroke-width="1.5"/>
+    <rect x="616" y="26" width="54" height="24" rx="4" fill="#a16207"/>
+    <text x="643" y="42" font-size="11.5" font-weight="800" letter-spacing="1.2" text-anchor="middle" fill="#fefce8">MCP</text>
+    <text x="616" y="78" font-size="15.5" font-weight="700" fill="#f4f4f5">Connected tooling</text>
+    <text x="616" y="102" font-size="12.5" fill="#d4d4d8">Relevant MCP servers</text>
+    <text x="616" y="120" font-size="12.5" fill="#d4d4d8">tailored to your stack</text>
+    <text x="616" y="146" font-size="11" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#fde047">APIs · docs · local tools</text>
+  </g>
+</svg>
