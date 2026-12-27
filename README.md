@@ -4,7 +4,7 @@
 
 Scans your project once and sorts tailored Google Antigravity setup recommendations into three sharp lanes.
 
-[Install](#install) &middot; [Lanes](#lanes) &middot; [Run](#run) &middot; [Files](#files) &middot; [License](#license)
+[Install](#install) &middot; [Lanes](#lanes) &middot; [Run](#run) &middot; [Files](#files)
 
 ---
 
