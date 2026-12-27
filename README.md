@@ -42,7 +42,3 @@ Recommendations stay concise, specific to your repository, and ready to apply.
 | :--- | :--- |
 | [`plugin.json`](./plugin.json) | Antigravity plugin manifest |
 | [`skills/antigravity-setup/SKILL.md`](./skills/antigravity-setup/SKILL.md) | Codebase audit and recommendation skill |
-
-## License
-
-MIT License *(add a `LICENSE` file before publishing)*.
