@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "antigravity-setup",
   "displayName": "Antigravity Setup",
-  "version": "1.0.0",
-  "description": "Scans projects and recommends tailored Antigravity rules, skills, and MCP servers.",
+  "version": "1.1.0",
+  "description": "Recommends the best skills, plugins, rules, and MCP servers for the current task before work starts.",
   "suggestedPrompts": [
-    "Analyze this repo and recommend Antigravity rules, skills, and MCP servers"
+    "Recommend the best skills, plugins, and MCP servers for this task"
   ]
 }
